@@ -1,5 +1,5 @@
 # I'm Arthur 👋
-### Senior Developer | UI Nerd | UX Enthusiast | Backend PRO
+### Senior Software Engineer | UI Nerd | UX Enthusiast | Backend PRO
 
 - 🌍 Based in **Florianópolis, Brazil**
 - 💼 Open to **Collaboration**
